@@ -21,4 +21,4 @@ LifeOS is designed as a local-first reflection app.
 
 ## Contact
 
-For privacy questions, contact: support@example.com
+For privacy questions, open an issue: https://github.com/kadaliao/lifeos-privacy-policy/issues

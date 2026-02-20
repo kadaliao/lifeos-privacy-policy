@@ -21,4 +21,4 @@ LifeOS 是一款本地优先的反思应用。
 
 ## 联系方式
 
-如有隐私问题，请联系：support@example.com
+如有隐私问题，请在此提交： https://github.com/kadaliao/lifeos-privacy-policy/issues
